@@ -1,0 +1,131 @@
+{
+    "resume_file": "sample_ml_resume.pdf",
+    "pdf_metadata": {
+        "file_name": "sample_ml_resume.pdf",
+        "file_path": "D:\\aventing_project\\tests\\sample_ml_resume.pdf",
+        "page_count": 1,
+        "character_count": 1103,
+        "word_count": 148,
+        "status": "Success"
+    },
+    "detected_skills": {
+        "Programming": [
+            "Python",
+            "C++",
+            "C",
+            "R",
+            "SQL"
+        ],
+        "Machine Learning & AI": [
+            "Machine Learning",
+            "Deep Learning",
+            "Artificial Intelligence",
+            "NLP",
+            "Scikit-learn",
+            "Pandas",
+            "NumPy",
+            "Matplotlib",
+            "Seaborn"
+        ],
+        "Web Frameworks": [
+            "FastAPI"
+        ],
+        "Databases": [
+            "MySQL",
+            "PostgreSQL"
+        ],
+        "Cloud & DevOps": [
+            "AWS",
+            "Docker",
+            "Linux",
+            "Git",
+            "GitHub"
+        ],
+        "Big Data": [],
+        "Core & Software Engineering": [
+            "REST API",
+            "Microservices",
+            "Algorithms"
+        ]
+    },
+    "top_job_matches": [
+        {
+            "rank": 1,
+            "job_id": 3,
+            "job_title": "Data Scientist",
+            "similarity_score": 0.2963,
+            "match_percentage": "29.63%",
+            "required_skills": "Python, Data Analysis, Machine Learning, Scikit-learn, Pandas, NumPy, SQL, Matplotlib, Seaborn, Statistics, R",
+            "job_description": "Looking for a Data Scientist to analyze complex corporate data, extract actionable insights, and build predictive models. Candidates will work with large datasets using Pandas, NumPy, and SQL, construct statistical regression and classification models with Scikit-learn, and create intuitive data visualisations using Matplotlib and Seaborn. Strong experience with machine learning, hypothesis testing, and storytelling with data is required."
+        },
+        {
+            "rank": 2,
+            "job_id": 1,
+            "job_title": "Machine Learning Engineer",
+            "similarity_score": 0.2945,
+            "match_percentage": "29.45%",
+            "required_skills": "Python, Machine Learning, Deep Learning, TensorFlow, PyTorch, Scikit-learn, Pandas, NumPy, Docker, AWS, Git",
+            "job_description": "We are seeking an experienced Machine Learning Engineer to design, build, and deploy production ML models. The ideal candidate will develop scalable machine learning pipelines, optimize deep learning algorithms, and collaborate with data engineering teams. Key responsibilities include feature engineering, model training with Scikit-learn, PyTorch, and TensorFlow, and deploying microservices using Docker and AWS. Requires strong Python programming, statistical modeling, and experience with NLP or Computer Vision systems."
+        },
+        {
+            "rank": 3,
+            "job_id": 26,
+            "job_title": "R&D Machine Learning Specialist",
+            "similarity_score": 0.1799,
+            "match_percentage": "17.99%",
+            "required_skills": "Python, Machine Learning, Scikit-learn, PyTorch, Pandas, NumPy, Statistics, R",
+            "job_description": "We are recruiting an R&D Machine Learning Specialist to pioneer advanced statistical models and predictive engines. Responsibilities include researching new ML architectures, running rigorous experiments in Python using Scikit-learn, PyTorch, and Pandas, and presenting technical insights to executive stakeholders. Ph.D. or Master's in CS/Data Science preferred."
+        },
+        {
+            "rank": 4,
+            "job_id": 6,
+            "job_title": "ML Research Intern",
+            "similarity_score": 0.1702,
+            "match_percentage": "17.02%",
+            "required_skills": "Python, Machine Learning, Deep Learning, PyTorch, Scikit-learn, Pandas, NumPy, Statistics",
+            "job_description": "We offer an ML Research Intern position for passionate students or graduate researchers. You will assist senior researchers in literature review, benchmarking machine learning algorithms, preprocessing experimental datasets with Pandas and NumPy, and training baseline models using Scikit-learn and PyTorch. Excellent Python skills, foundational linear algebra, and curiosity for AI are required."
+        },
+        {
+            "rank": 5,
+            "job_id": 2,
+            "job_title": "AI Engineer",
+            "similarity_score": 0.1351,
+            "match_percentage": "13.51%",
+            "required_skills": "Python, Artificial Intelligence, NLP, Deep Learning, PyTorch, TensorFlow, FastAPI, REST API, Docker, AWS, Git",
+            "job_description": "Join our AI Innovation lab as an AI Engineer focusing on generative models, natural language processing, and smart automation systems. You will implement transformer architectures, develop custom LLM applications, fine-tune pretrained models, and integrate REST APIs. Proficiency in Python, PyTorch, HuggingFace, FastAPI, and vector databases is essential. Experience with CI/CD and cloud deployment on Azure or AWS is highly desired."
+        }
+    ],
+    "best_match": {
+        "job_title": "Data Scientist",
+        "match_percentage": "29.63%",
+        "similarity_score": 0.2963
+    },
+    "skill_gap": {
+        "matched_skills": [
+            "Machine Learning",
+            "Matplotlib",
+            "NumPy",
+            "Pandas",
+            "Python",
+            "R",
+            "SQL",
+            "Scikit-learn",
+            "Seaborn"
+        ],
+        "missing_skills": [
+            "Data Analysis",
+            "Statistics"
+        ],
+        "total_job_skills_count": 11,
+        "matched_count": 9,
+        "missing_count": 2,
+        "skill_coverage_pct": 81.82,
+        "skill_coverage_str": "82%"
+    },
+    "recommendations": [
+        "Your background shows strong alignment with Data Scientist roles.",
+        "Outstanding technical skill coverage for this role! You meet almost all key requirements.",
+        "Consider learning or highlighting experience with Data Analysis.",
+        "Consider learning or highlighting experience with Statistics."
+    ]
+}
